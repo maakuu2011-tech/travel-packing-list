@@ -643,7 +643,7 @@ export const guides = [
     category: "日数別",
     tripLabel: "2泊3日",
     title: "2泊3日の持ち物リスト",
-    seoTitle: "2泊3日の持ち物リスト｜服の枚数・忘れ物チェック",
+    seoTitle: "2泊3日の持ち物リスト｜服・下着は何枚？忘れ物チェック",
     dateModified: "2026-10-01",
     description: "2泊3日の旅行に必要な持ち物をチェックリストで整理。服・下着の枚数、充電器、洗面用品、出発直前に入れる物まで確認できます。",
     relatedSlugs: ["one-night-two-days", "domestic-trip-packing", "carry-on-only"],
