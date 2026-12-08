@@ -28,8 +28,8 @@ const articleStructuredData = {
   headline: guide.title,
   description: guide.description,
   mainEntityOfPage: pageUrl,
-  datePublished: "2026-07-28",
-  dateModified: guide.dateModified || "2026-07-28",
+  datePublished: guide.datePublished || "2026-07-28",
+  dateModified: guide.dateModified || guide.datePublished || "2026-07-28",
   author: {
     "@type": "Organization",
     name: "旅じたくリスト",
