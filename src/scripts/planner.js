@@ -932,15 +932,20 @@ if (root) {
       url: shareUrl,
     };
 
-    try {
-      if (navigator.share) {
+    if (navigator.share) {
+      try {
         await navigator.share(shareData);
-      } else {
-        await navigator.clipboard.writeText(shareUrl);
-        setStatus("チェック状況を含む共有用URLをコピーしました");
+        return;
+      } catch (error) {
+        if (error?.name === "AbortError") return;
       }
-    } catch (error) {
-      if (error?.name !== "AbortError") setStatus("共有できませんでした");
+    }
+
+    try {
+      await navigator.clipboard.writeText(shareUrl);
+      setStatus("チェック状況を含む共有用URLをコピーしました");
+    } catch {
+      setStatus("共有できませんでした");
     }
   });
 
